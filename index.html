@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sesgos en la Inteligencia Artificial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="tag">Infografía interactiva</span>
+      <h1>Sesgos en la Inteligencia Artificial</h1>
+      <p>Cuando los algoritmos también pueden discriminar</p>
+      <button onclick="scrollToSection('intro')">Explorar infografía</button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="intro" class="section">
+      <h2>¿Qué es un sesgo en IA?</h2>
+      <p>
+        Un sesgo en inteligencia artificial ocurre cuando un sistema automatizado produce resultados injustos,
+        desiguales o discriminatorios debido a los datos con los que fue entrenado, las decisiones de diseño
+        o el contexto social donde se aplica.
+      </p>
+    </section>
+
+    <section class="section cards-section">
+      <h2>¿Dónde aparecen los sesgos?</h2>
+
+      <div class="cards">
+        <div class="card" onclick="showInfo('datos')">
+          <h3>Datos</h3>
+          <p>Cuando la información usada para entrenar la IA no representa a todos por igual.</p>
+        </div>
+
+        <div class="card" onclick="showInfo('diseno')">
+          <h3>Diseño</h3>
+          <p>Cuando quienes crean el sistema toman decisiones sin considerar impactos éticos.</p>
+        </div>
+
+        <div class="card" onclick="showInfo('uso')">
+          <h3>Uso social</h3>
+          <p>Cuando la IA se aplica en contextos sensibles como empleo, educación o seguridad.</p>
+        </div>
+      </div>
+
+      <div id="info-box" class="info-box">
+        Haz clic en una tarjeta para ver más información.
+      </div>
+    </section>
+
+    <section class="section dark">
+      <h2>Ejemplo práctico</h2>
+      <p>
+        Un sistema de IA usado para seleccionar hojas de vida puede aprender de datos históricos donde ciertos
+        grupos fueron contratados con menos frecuencia. Si no se corrige, el algoritmo puede repetir esa exclusión.
+      </p>
+
+      <div class="interactive-box">
+        <h3>Simulación rápida</h3>
+        <p>Selecciona el tipo de dato usado para entrenar el algoritmo:</p>
+
+        <select id="dataSelect" onchange="simulateBias()">
+          <option value="">Selecciona una opción</option>
+          <option value="balanceado">Datos diversos y balanceados</option>
+          <option value="sesgado">Datos históricos sesgados</option>
+          <option value="incompleto">Datos incompletos</option>
+        </select>
+
+        <p id="result"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Principales consecuencias éticas</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>01</span>
+          <p>Discriminación automatizada contra ciertos grupos sociales.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>02</span>
+          <p>Falta de transparencia sobre cómo se toman las decisiones.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>03</span>
+          <p>Reproducción de desigualdades existentes en la sociedad.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>04</span>
+          <p>Dificultad para reclamar o corregir decisiones injustas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section solution">
+      <h2>¿Cómo usar la IA de forma responsable?</h2>
+
+      <div class="solution-grid">
+        <div>
+          <h3>Datos diversos</h3>
+          <p>Usar bases de datos amplias, actualizadas y representativas.</p>
+        </div>
+
+        <div>
+          <h3>Auditoría humana</h3>
+          <p>Revisar los resultados de la IA antes de tomar decisiones importantes.</p>
+        </div>
+
+        <div>
+          <h3>Transparencia</h3>
+          <p>Explicar cómo funciona el sistema y qué datos utiliza.</p>
+        </div>
+
+        <div>
+          <h3>Responsabilidad</h3>
+          <p>Definir quién responde cuando una IA causa daño o discriminación.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section call">
+      <h2>Mensaje final</h2>
+      <p>
+        La inteligencia artificial no es neutral por sí sola. Su impacto depende de cómo se diseña,
+        con qué datos se entrena y quién supervisa sus decisiones.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Juan Francisco Realpe Sánchez</p>
+    <p>Estudiante de especialización en diseño con IA</p>
+    <p>Universidad Utadeo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
